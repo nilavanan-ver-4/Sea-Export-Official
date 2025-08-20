@@ -1,4 +1,19 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+ # Seafood Business Next.js Application
+
+ This is a Next.js project representing a website for a seafood business. The application features various pages to showcase products, company information, and potentially handle customer interactions.
+
+ ## Features
+
+ *   **Contact Page:** Styled with a layout for contact information and a submission form.
+ *   **New Launches Page:** Designed as a landing page with a "Boost Your Startup" theme, including a prominent heading, descriptive text, call-to-action button, and abstract background elements.
+ *   **Our Exports Page:** Implemented with a swipeable interface using the Swiper library to showcase export products or categories in a product page template style, with abstract background elements.
+ *   **Fische App Page:** Visually represents a mobile app interface related to fish, featuring different content sections, placeholder images, and a dedicated box for a sample QR code.
+ *   **About Us Page:** Designed as a landing page with a main heading, descriptive text, call-to-action buttons, social media icon placeholders, and circular image placeholders.
+ *   **Navbar:** Provides navigation links to the Home, About Us, Our Values, Our Main Products, Fische App, Our Exports, New Launches (with a dropdown), Contact Us, Admin Dashboard, Logo, and Order History pages.
+
+ ---
+
+ This project was bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
 ## Getting Started
 
